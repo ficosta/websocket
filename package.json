@@ -1,0 +1,20 @@
+{
+  "name": "websocket-broadcast-server",
+  "version": "1.0.0",
+  "description": "WebSocket server that broadcasts messages to all connected clients",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["websocket", "express", "broadcast"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
